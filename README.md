@@ -69,10 +69,10 @@ Given a set of **five cities with known coordinates**, determine the shortest po
 ## Supplementary Documents
 
 📄 **Project Report (PDF)**  
-[View Report](https://github.com/KiruthikaRamadoss/Tabu-Search-TSP-Optimization/blob/main/Project%20Report%20-%20Kiruthika_Ramadoss.pdf)
+[View Report](https://drive.google.com/file/d/1A9DSOl9atWocq-qrpB4S7FghRScm7RFZ/view?usp=sharing)
 
 📊 **Project Presentation (PPTX)**  
-[View Presentation](https://github.com/KiruthikaRamadoss/Tabu-Search-TSP-Optimization/blob/main/Project%20Presentation%20-%20Kiruthika_Ramadoss.pptx)
+[View Presentation](https://docs.google.com/presentation/d/1f2hX9iOyF239MS4r1Lh9unccl5PhPkf2/edit?usp=sharing&ouid=107908251562778661836&rtpof=true&sd=true)
 
 ---
 
